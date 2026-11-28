@@ -1,0 +1,372 @@
+{
+ "slug": "bulk-zero",
+ "artist": "Artist TBC",
+ "album": "BULK ZERO",
+ "subtitle": "A set",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 888.2,
+ "track_count": 8,
+ "explicit": false,
+ "status": "COMPLETE (one take per track; audio unauditioned by a human)",
+ "description": "Eight tracks, one take each, from the Suno playlist BULK ZERO (created 26 September 2026, sampled). AI-assisted music; music and vocals generated with Suno.",
+ "released": null,
+ "selection_summary": "Every track has one take only (the Suno Studio export). None is liked in Suno, so no takes were compared or swapped. The notes below are what the measurements found; a flag is a reason for a human to listen, not a verdict.",
+ "links": {},
+ "credits": {
+  "band": "Artist: not recorded anywhere locally (the ledger lists it as unknown), so it is shown as TBC.",
+  "producer_writer": "Producer / writer: TBC. No producer or writer credit is recorded in any local file, so none is claimed here.",
+  "voice_and_music": "Generated with Suno (Studio multitrack mixdowns of the original clips). No human vocalist or live band.",
+  "artwork": "No artwork for this album exists locally. The cover is a labelled placeholder drawn for the archive (the title BULK / ZERO in off-white and yellow on a dark concrete field above a yellow-and-black caution stripe band); it is not official artwork.",
+  "lyrics": "No lyrics are held locally for this album. None are shown, and none were transcribed or invented."
+ },
+ "audio_note": "MP3 320 kbps 48 kHz, mastered here from Suno Studio Multitrack mixdowns (WAV 48 kHz 32-bit float, kept untouched) to about -11.5 LUFS with a look-ahead peak limiter; true peak at or below -1.0 dBTP on the MP3s.",
+ "alternates": "None exported. Suno may hold other takes or versions (see the ledger), but only one take per track was downloaded.",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "INSPIRATIONAL TONES",
+   "src": "audio/01-inspirational-tones.mp3",
+   "download": "audio/01-inspirational-tones.mp3",
+   "duration": 36.24,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "8cbc5c50-0a78-456c-99f0-a4a42638a4e3",
+   "suno_url": "https://suno.com/song/8cbc5c50-0a78-456c-99f0-a4a42638a4e3",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -30 dB rather than a fade-out and is cut off there.",
+    "The source mixdown peaks at +0.1 dBFS (floating point, over full scale); the master was gained down and limited, so the MP3 is not clipped."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 367435,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.4,
+    "lra": 5.3,
+    "source_lufs": -16.3,
+    "source_true_peak_dbtp": 0.1,
+    "gain_db": 5.3,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 13,
+    "clip_runs": 12,
+    "last_250ms_db": -30.0,
+    "last_20ms_rms_db": -30.299999237060547,
+    "body_db": -15.5,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 2,
+   "title": "BURB POOR",
+   "src": "audio/02-burb-poor.mp3",
+   "download": "audio/02-burb-poor.mp3",
+   "duration": 65.88,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "ca247a50-801a-4c71-be4d-1e03ccb10a3e",
+   "suno_url": "https://suno.com/song/ca247a50-801a-4c71-be4d-1e03ccb10a3e",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 346091,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 6.2,
+    "source_lufs": -16.4,
+    "source_true_peak_dbtp": -3.7,
+    "gain_db": 4.9,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -49.0,
+    "last_20ms_rms_db": -47.20000076293945,
+    "body_db": -17.100000381469727,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 3,
+   "title": "POSSESSED BY THE MESS",
+   "src": "audio/03-possessed-by-the-mess.mp3",
+   "download": "audio/03-possessed-by-the-mess.mp3",
+   "duration": 139.06,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "b17be287-6f9b-4674-8f2d-095624469c2e",
+   "suno_url": "https://suno.com/song/b17be287-6f9b-4674-8f2d-095624469c2e",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -72 dB)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 332362,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 9.1,
+    "source_lufs": -14.8,
+    "source_true_peak_dbtp": -0.5,
+    "gain_db": 3.3,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -72.4000015258789,
+    "last_20ms_rms_db": -65.69999694824219,
+    "body_db": -18.0,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 4,
+   "title": "BULK ZERO",
+   "src": "audio/04-bulk-zero.mp3",
+   "download": "audio/04-bulk-zero.mp3",
+   "duration": 42.58,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "42fb8402-1f4b-4686-9ca0-115b5f275ea9",
+   "suno_url": "https://suno.com/song/42fb8402-1f4b-4686-9ca0-115b5f275ea9",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 36 s (may be deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 360372,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 8.7,
+    "source_lufs": -16.5,
+    "source_true_peak_dbtp": -1.4,
+    "gain_db": 5.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -45.20000076293945,
+    "last_20ms_rms_db": -35.099998474121094,
+    "body_db": -21.0,
+    "internal_silences_s": [
+     36.0,
+     36.1,
+     36.2
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "title": "DAMNED",
+   "src": "audio/05-damned.mp3",
+   "download": "audio/05-damned.mp3",
+   "duration": 153.12,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "c264da52-ba7a-49fa-b0bc-a43c46a55c76",
+   "suno_url": "https://suno.com/song/c264da52-ba7a-49fa-b0bc-a43c46a55c76",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -78 dB).",
+    "Short dips below -55 dB around 42, 135, 152 s (may be deliberate).",
+    "Wide loudness range in the source (LRA 11.7 LU)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 331225,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.3,
+    "lra": 11.5,
+    "source_lufs": -15.3,
+    "source_true_peak_dbtp": -3.9,
+    "gain_db": 3.8,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -77.80000305175781,
+    "last_20ms_rms_db": -70.9000015258789,
+    "body_db": -17.100000381469727,
+    "internal_silences_s": [
+     41.6,
+     134.9,
+     135.0,
+     151.6,
+     151.7,
+     151.8,
+     151.9,
+     152.0
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "title": "DARK MIRRORS",
+   "src": "audio/06-dark-mirrors.mp3",
+   "download": "audio/06-dark-mirrors.mp3",
+   "duration": 174.43,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "0bdb04f5-0d81-4245-9c16-eb6717ac4d9e",
+   "suno_url": "https://suno.com/song/0bdb04f5-0d81-4245-9c16-eb6717ac4d9e",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 329854,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 7.8,
+    "source_lufs": -14.9,
+    "source_true_peak_dbtp": -3.4,
+    "gain_db": 3.4,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -43.20000076293945,
+    "last_20ms_rms_db": -62.400001525878906,
+    "body_db": -11.899999618530273,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 7,
+   "title": "SWANK FOREVER",
+   "src": "audio/07-swank-forever.mp3",
+   "download": "audio/07-swank-forever.mp3",
+   "duration": 126.72,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "30d1343d-8f07-42e1-a0c8-7566cff881e8",
+   "suno_url": "https://suno.com/song/30d1343d-8f07-42e1-a0c8-7566cff881e8",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -31 dB rather than a fade-out and is cut off there.",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -27 dB RMS against a median of -18 dB, which points to a long fade-out or quiet outro.",
+    "Wide loudness range in the source (LRA 11.4 LU)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 333564,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 10.1,
+    "source_lufs": -16.8,
+    "source_true_peak_dbtp": -0.8,
+    "gain_db": 6.3,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -30.600000381469727,
+    "last_20ms_rms_db": -44.20000076293945,
+    "body_db": -27.200000762939453,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 8,
+   "title": "BURN CITY / SAME FIRE",
+   "src": "audio/08-burn-city-same-fire.mp3",
+   "download": "audio/08-burn-city-same-fire.mp3",
+   "duration": 150.22,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "07f3a5ce-c0e7-4703-a3b9-1effe584aa29",
+   "suno_url": "https://suno.com/song/07f3a5ce-c0e7-4703-a3b9-1effe584aa29",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -122 dB).",
+    "Short dips below -55 dB around 147, 148 s (may be deliberate).",
+    "A dip to about -83 dB lasting about 0.2 s, roughly 1.9 s before the end, then the music returns (possibly deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 331444,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.1,
+    "lra": 5.9,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -2.8,
+    "gain_db": 4.1,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -121.9000015258789,
+    "last_20ms_rms_db": -110.9000015258789,
+    "body_db": -18.0,
+    "internal_silences_s": [
+     147.3,
+     147.4,
+     147.5,
+     147.6,
+     147.7,
+     147.8,
+     147.9,
+     148.0
+    ]
+   }
+  }
+ ]
+}
